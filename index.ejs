@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style1.css">
+</head> 
+<body>
+  
+<div class="width-taker">
+
+<div class="pagination-container">
+    <div class="reset" style="padding: 20px; width: 100%; height: 20px; background: #1db7ff; display: flex; align-items: center; justify-content: space-between;"><a href="/pagination" style="color: #ffffff;">Home</a><span style="padding: 5px 7px;"><input type="text" style="padding: 5px 20px;" id="inputtaker"><input type="submit" id="submitbtn" style="padding: 5px 20px; margin: 2px;"></span> </div> 
+    <div class="pagination-view">
+
+
+
+<table>
+<tr style="border: 1px solid black;padding: 20px 58px; color: rgb(0, 0, 0);">
+    <th>
+Student ID
+<a href="/pagination?page=<%=page%>&sort=student_id&order=ASC" style="color: #1db7ff;"> ▲</a>
+<a href="/pagination?page=<%=page%>&sort=student_id&order=DESC" style="color: #1db7ff;">▼</a>
+</th>
+
+<th>
+Name
+<a href="/pagination?page=<%=page%>&sort=student_fname&order=ASC" style="color: #1db7ff;">▲</a>
+<a href="/pagination?page=<%=page%>&sort=student_fname&order=DESC " style="color: #1db7ff;">▼</a>
+</th>
+
+<th style="border: 1px solid black;padding: 20px 58px; color: rgb(0, 0, 0);">address</th>
+<th style="border: 1px solid black;padding: 20px 58px; color: rgb(20, 20, 20);">email</th>
+<th style="border: 1px solid black;padding: 20px 58px; color: rgb(15, 15, 15);"> dob</th>
+<th style="border: 1px solid black;padding: 20px 58px; color: rgb(0, 0, 0);">gender</th>
+<th>
+City
+<a href="/pagination?page=<%=page%>&sort=student_city&order=ASC" style="color: #1db7ff;">▲</a>
+<a href="/pagination?page=<%=page%>&sort=student_city&order=DESC" style="color: #1db7ff;"> ▼</a>
+</th></tr>
+
+<!-- <% for(let i = 0; i < result.length; i++){ %>
+    <h1><%= result[i].student_name %></h1>
+<% } %> -->
+<% for(let i=0;i<result.length;i++){ %>
+<tr>
+<td><%= result[i].student_id %></td>
+<td><%= result[i].student_fname %> <%= result[i].student_lname %></td>
+<td><%= result[i].student_address %></td>
+<td><%= result[i].student_email %></td>
+<td><%= result[i].student_dob %></td>
+<td><%= result[i].student_gender %></td>
+<td><%= result[i].student_city %></td>
+</tr>
+<% } %>
+<tr></tr>
+
+
+
+
+</table>
+
+
+</div>
+   <div class="pagination-controls">
+
+<% if(page > 1){ %>
+<a href="/pagination?page=<%=page-1%>&sort=<%=sort%>&order=<%=order%>&search=<%=search%>">
+Prev
+</a>
+<% } %>
+
+<span>Page <%=page%> of <%=totalPages%></span>
+
+<% if(page < totalPages){ %>
+<a href="/pagination?page=<%=page+1%>&sort=<%=sort%>&order=<%=order%>&search=<%=search%>">
+Next
+</a>
+</a>
+<% } %>
+
+</div>
+
+
+
+
+</div>
+
+   
+  <script src="/css/index.js"></script>
+</body>
+</html> 

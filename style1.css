@@ -1,0 +1,99 @@
+table,th{
+    border: 1px solid;
+    color: rgb(0, 0, 0);
+}
+td{
+    border-bottom: 1px solid;
+    padding: 2px 5px;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+
+   
+.width-taker{
+    background: rgb(255, 255, 255);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+
+}
+
+
+.pagination-container{
+    background: rgb(177, 177, 177);
+    width: 100vw;
+    margin: 20PX;
+    overflow-y: hidden;
+    padding: 10px;  
+   
+}
+.pagination-controls{
+    background: rgb(39, 188, 247);
+    height: 10%;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    
+
+
+    
+}
+button{
+    padding: 5px 10px;
+}
+.pagination-view{
+    background-color: rgb(255, 255, 255);
+    height: 80%;
+    overflow: scroll; 
+    display: flex;
+    justify-content: center;
+    padding: 25px;
+    
+}
+
+.prev-btn , .page-counter,.next-btn{
+    background: white;
+    height: 50px;
+    width: 50px;
+    margin: 0px 20px;
+    border-radius: 50%;
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+  
+    
+   
+    
+
+}
+.page-counter{
+    background: orange;
+    /* overflow: hidden; */
+    
+
+
+}
+span{
+    color: rgb(20, 20, 20);
+    margin: 0px 50px;
+
+}
+/* span{
+    transform: translateX(275px);
+} */
+/* span{
+    transform: translateX(165px);
+}
+span{
+    transform: translateX(55px);
+} */
+ a{
+    text-decoration: none;
+    /* background: blue; */
+    color: rgb(255, 255, 255);
+ }
+ 
